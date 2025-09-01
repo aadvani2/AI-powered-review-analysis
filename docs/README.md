@@ -3,6 +3,9 @@
 A full-stack AI SaaS application for analyzing customer reviews from Google Reviews and Yelp for Lava Lounge Houston.
 
 ## 🚀 Features
+<img width="1371" height="725" alt="Screen Shot 2025-08-31 at 9 10 47 PM" src="https://github.com/user-attachments/assets/2f28e556-c62b-41f7-b792-5be9a8a5312a" />
+<img width="1424" height="696" alt="Screen Shot 2025-08-31 at 9 10 38 PM" src="https://github.com/user-attachments/assets/6667592f-14f5-4b96-93fb-2fa43498bf93" />
+<img width="1398" height="717" alt="Screen Shot 2025-08-31 at 9 10 15 PM" src="https://github.com/user-attachments/assets/34cd2a6e-070a-41df-a5b1-ae169a3d8fa6" />
 
 - **Multi-Source Review Collection**: Automatically fetch reviews from Google Places API and Yelp API
 - **AI-Powered Analysis**: Sentiment analysis and aspect-based insights using HuggingFace Transformers
